@@ -1,6 +1,6 @@
 command = exec fish
 theme = Jellybeans
-font-family = Mononoki Nerd Font
+font-family = MonaspiceNE Nerd Font
 font-size = 16
 #font-style = Bold
 cursor-style = block
