@@ -1,0 +1,9 @@
+{
+  "uuid": "disable-screenshot-notification@local",
+  "name": "Disable Screenshot Notification",
+  "description": "Suppresses the notification (with thumbnail) shown by GNOME Shell after taking a screenshot.",
+  "shell-version": [
+    "50"
+  ],
+  "version": 1
+}
