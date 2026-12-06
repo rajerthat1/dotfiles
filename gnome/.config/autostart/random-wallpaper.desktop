@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Random Wallpaper
+Comment=Pick a new wallpaper from ~/Pictures/Wallpapers on every login
+Exec=/home/raj/.local/bin/random-wallpaper.sh
+Terminal=false
+NoDisplay=true
+X-GNOME-Autostart-enabled=true
