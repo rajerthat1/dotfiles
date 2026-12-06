@@ -2,6 +2,7 @@ if status is-interactive
 end
 set fish_greeting
 set -x PATH $PATH $HOME/go/bin
+fish_add_path $HOME/.opencode/bin
 function y
 	set tmp (mktemp -t "yazi-cwd.XXXXXX")
 	command yazi $argv --cwd-file="$tmp"

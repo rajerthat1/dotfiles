@@ -1,8 +1,8 @@
 command = exec fish
 theme = Jellybeans
-font-family = CaskaydiaMono Nerd Font
+font-family = AnnotationM Nerd Font
 font-size = 16
-#font-style = Bold
+font-style = Medium
 cursor-style = block
 cursor-style-blink = false
 shell-integration-features = false

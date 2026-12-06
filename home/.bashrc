@@ -25,4 +25,10 @@ fi
 unset rc
 export PATH="$PATH:$HOME/go/bin"
 eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"
+# Fedora's core tools must win over Linuxbrew's shadowing copies
+# (openssl, python3, sqlite3, util-linux, dbus). Brew-only leaves still resolve.
+export PATH="/usr/bin:/usr/sbin:$PATH"
 export PATH="$HOME/.cargo/bin:$PATH"
+
+# opencode
+export PATH=/home/raj/.opencode/bin:$PATH
